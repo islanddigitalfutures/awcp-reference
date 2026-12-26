@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "awcp-reference"
+version = "1.0.0"
+description = "Reference implementation and evaluation of the Algorithmic Wakalah Control Plane"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+authors = [{ name = "Mohamed Shareef" }, { name = "Ismail Nizam" }]
+
+[project.urls]
+Repository = "https://github.com/islanddigitalfutures/awcp-reference"
+
+[project.optional-dependencies]
+figures = ["matplotlib>=3.7", "numpy"]
+
+[tool.setuptools]
+packages = ["awcp"]

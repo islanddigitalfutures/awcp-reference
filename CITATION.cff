@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "Algorithmic Wakalah Control Plane (AWCP): Research Reference Implementation"
+abstract: >-
+  Research implementation of a control plane that translates the Islamic law of agency
+  (wakalah) into runtime controls for AI agents, with conformance tests, threat
+  simulations, and reconstruction of incidents from records. Not a production gateway.
+keywords: [agentic AI, accountability, delegation, revocation, runtime policy enforcement, wakalah]
+message: "If you use this software, please cite it and the accompanying paper."
+type: software
+version: 1.0.0
+license: Apache-2.0
+date-released: "2026-12-26"
+repository-code: "https://github.com/islanddigitalfutures/awcp-reference"
+authors:
+  - family-names: Shareef
+    given-names: Mohamed
+    affiliation: Island Digital Futures Institute
+    orcid: "https://orcid.org/0009-0001-5480-6515"
+  - family-names: Nizam
+    given-names: Ismail
+    affiliation: INCEIF University
+    orcid: "https://orcid.org/0000-0003-4159-5533"

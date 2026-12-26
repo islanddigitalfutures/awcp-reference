@@ -1,0 +1,109 @@
+{
+ "revocation_wait": [
+  {
+   "guarded": false,
+   "work_ms": 10.0,
+   "median_ms": 10.510398500173324,
+   "max_ms": 11.327112999424571
+  },
+  {
+   "guarded": true,
+   "work_ms": 10.0,
+   "median_ms": 0.13934150001659873,
+   "max_ms": 2.126039999893692
+  },
+  {
+   "guarded": false,
+   "work_ms": 50.0,
+   "median_ms": 50.705346500308224,
+   "max_ms": 59.68287599989708
+  },
+  {
+   "guarded": true,
+   "work_ms": 50.0,
+   "median_ms": 0.1469885000915383,
+   "max_ms": 1.3331360005395254
+  }
+ ],
+ "n": 20000,
+ "warm_up": 2000,
+ "processes": 10,
+ "python": "3.13.18",
+ "os": "Linux-6.18.44-fc-v2641-x86_64-with-glibc2.39",
+ "cpu": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+ "cores": 2,
+ "rows": [
+  {
+   "mode": "Direct call",
+   "depth": 1,
+   "median_us": 0.1265,
+   "median_min": 0.112,
+   "median_max": 0.17,
+   "p99_us": 0.2485
+  },
+  {
+   "mode": "Per-call attribute checks",
+   "depth": 1,
+   "median_us": 50.501,
+   "median_min": 44.391000000000005,
+   "median_max": 53.3405,
+   "p99_us": 124.8475
+  },
+  {
+   "mode": "AWCP",
+   "depth": 1,
+   "median_us": 55.68275,
+   "median_min": 54.694500000000005,
+   "median_max": 79.6235,
+   "p99_us": 152.9875
+  },
+  {
+   "mode": "AWCP",
+   "depth": 2,
+   "median_us": 62.89325,
+   "median_min": 61.809,
+   "median_max": 77.458,
+   "p99_us": 152.877
+  },
+  {
+   "mode": "AWCP",
+   "depth": 3,
+   "median_us": 69.44,
+   "median_min": 66.73949999999999,
+   "median_max": 98.5395,
+   "p99_us": 161.119
+  },
+  {
+   "mode": "AWCP",
+   "depth": 5,
+   "median_us": 77.44575,
+   "median_min": 75.7955,
+   "median_max": 120.653,
+   "p99_us": 177.5215
+  },
+  {
+   "mode": "AWCP",
+   "depth": 10,
+   "median_us": 95.42875000000001,
+   "median_min": 92.0815,
+   "median_max": 153.749,
+   "p99_us": 219.535
+  },
+  {
+   "mode": "AWCP",
+   "depth": 20,
+   "median_us": 136.13850000000002,
+   "median_min": 132.293,
+   "median_max": 218.094,
+   "p99_us": 287.872
+  },
+  {
+   "mode": "AWCP",
+   "depth": 50,
+   "median_us": 245.55375,
+   "median_min": 237.05200000000002,
+   "median_max": 375.6625,
+   "p99_us": 485.038
+  }
+ ]
+}

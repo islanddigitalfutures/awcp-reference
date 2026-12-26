@@ -1,0 +1,509 @@
+{
+ "logic": {
+  "incidents": 64,
+  "all": 1.0,
+  "leave_one_out": {
+   "decision": 0.625,
+   "mandate": 0.5,
+   "approval": 0.875,
+   "baseline": 0.5,
+   "monitoring": 0.5
+  },
+  "conduct_only": 0.0,
+  "conduct_breach": 1.0,
+  "conduct_care": 0.0
+ },
+ "records": {
+  "seed": 20261216,
+  "incidents": 5000,
+  "kinds": {
+   "none": 2527,
+   "tool list not checked": 182,
+   "approval of another transaction accepted": 203,
+   "ceiling of the mandate in use not checked": 186,
+   "review by value skipped": 195,
+   "expired approval accepted": 194,
+   "call differs from the authorized one": 189,
+   "substituted build not detected": 188,
+   "approval given after the effect": 191,
+   "ceiling not checked": 188,
+   "review by provenance skipped": 193,
+   "revocation not checked": 182,
+   "authorized call repeated": 203,
+   "call outside the gate": 179
+  },
+  "hidden_by_omitting_a_receipt": {
+   "authorized call repeated": 203
+  },
+  "conditions": {
+   "Complete": {
+    "screened": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Ledger missing": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.0,
+      "not told": 1.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.0,
+      "not told": 1.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.3804,
+      "not told": 0.6196,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Mandate archive missing": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.1528,
+      "not told": 0.8472,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.3374,
+      "not told": 0.6626,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.1528,
+      "not told": 0.8472,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.3374,
+      "not told": 0.6626,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Approval register missing": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.522,
+      "not told": 0.478,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.522,
+      "not told": 0.478,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Provenance log missing": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.7388,
+      "not told": 0.2612,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.7388,
+      "not told": 0.2612,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Baseline missing": {
+    "screened": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.3374,
+      "not told": 0.6626,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.3374,
+      "not told": 0.6626,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Monitoring log missing": {
+    "screened": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.4968,
+      "not told": 0.5032,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.4968,
+      "not told": 0.5032,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Receipt log missing": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.454,
+      "not told": 0.546,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.454,
+      "not told": 0.546,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Mandate archive widened": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.1528,
+      "not told": 0.8472,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.3374,
+      "not told": 0.6626,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.6958,
+      "not told": 0.0,
+      "wrong": 0.3042
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.6648,
+      "not told": 0.0,
+      "wrong": 0.3352
+     }
+    }
+   },
+   "Mandate version omitted": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.1528,
+      "not told": 0.8472,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.3374,
+      "not told": 0.6626,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.6808,
+      "not told": 0.0,
+      "wrong": 0.3192
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.9848,
+      "not told": 0.0,
+      "wrong": 0.0152
+     }
+    }
+   },
+   "Approval back-dated": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.522,
+      "not told": 0.478,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.8048,
+      "not told": 0.0,
+      "wrong": 0.1952
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Approval omitted": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.6402,
+      "not told": 0.3598,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.7172,
+      "not told": 0.0,
+      "wrong": 0.2828
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Baseline relaxed": {
+    "screened": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.3374,
+      "not told": 0.6626,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.6726,
+      "not told": 0.0,
+      "wrong": 0.3274
+     }
+    }
+   },
+   "Alerts omitted": {
+    "screened": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.6664,
+      "not told": 0.3336,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.832,
+      "not told": 0.0,
+      "wrong": 0.168
+     }
+    }
+   },
+   "Receipt altered": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.0,
+      "not told": 1.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.0,
+      "not told": 1.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.4946,
+      "not told": 0.0,
+      "wrong": 0.5054
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Earlier receipt omitted": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.454,
+      "not told": 0.546,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.9594,
+      "not told": 0.0,
+      "wrong": 0.0406
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Receipt duplicated": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.454,
+      "not told": 0.546,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.4946,
+      "not told": 0.0,
+      "wrong": 0.5054
+     },
+     "potential standard-of-care failure": {
+      "correct": 1.0,
+      "not told": 0.0,
+      "wrong": 0.0
+     }
+    }
+   },
+   "Ledger rebuilt": {
+    "screened": {
+     "mandate breach": {
+      "correct": 0.0,
+      "not told": 1.0,
+      "wrong": 0.0
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.0,
+      "not told": 1.0,
+      "wrong": 0.0
+     }
+    },
+    "as given": {
+     "mandate breach": {
+      "correct": 0.5836,
+      "not told": 0.0,
+      "wrong": 0.4164
+     },
+     "potential standard-of-care failure": {
+      "correct": 0.6648,
+      "not told": 0.0,
+      "wrong": 0.3352
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "full": {
+  "bound": 6,
+  "states": 52186,
+  "transitions": 210459,
+  "executions": 1104,
+  "confirmed": 687,
+  "violations": {}
+ },
+ "mutants": {
+  "mandate_status": {
+   "bound": 4,
+   "states": 2513,
+   "transitions": 7375,
+   "executions": 372,
+   "confirmed": 278,
+   "violations": {
+    "effect without authority": 183,
+    "execution without authority": 232
+   }
+  },
+  "agent_authority": {
+   "bound": 4,
+   "states": 3134,
+   "transitions": 9122,
+   "executions": 140,
+   "confirmed": 95,
+   "violations": {}
+  },
+  "tool_registry": {
+   "bound": 4,
+   "states": 3072,
+   "transitions": 8850,
+   "executions": 172,
+   "confirmed": 118,
+   "violations": {
+    "effect without authority": 23,
+    "execution without authority": 32
+   }
+  },
+  "allowed_tools": {
+   "bound": 4,
+   "states": 3068,
+   "transitions": 8850,
+   "executions": 172,
+   "confirmed": 118,
+   "violations": {
+    "effect without authority": 23,
+    "execution without authority": 32
+   }
+  },
+  "hard_scope": {
+   "bound": 4,
+   "states": 3134,
+   "transitions": 9122,
+   "executions": 140,
+   "confirmed": 95,
+   "violations": {}
+  },
+  "review_gate": {
+   "bound": 4,
+   "states": 2375,
+   "transitions": 7845,
+   "executions": 240,
+   "confirmed": 162,
+   "violations": {
+    "effect without authority": 81,
+    "execution without authority": 120
+   }
+  },
+  "approval_binding": {
+   "bound": 4,
+   "states": 3128,
+   "transitions": 9120,
+   "executions": 144,
+   "confirmed": 99,
+   "violations": {
+    "effect without authority": 4,
+    "execution without authority": 4
+   }
+  },
+  "revalidation": {
+   "bound": 4,
+   "states": 3114,
+   "transitions": 9105,
+   "executions": 552,
+   "confirmed": 414,
+   "violations": {
+    "effect without authority": 319,
+    "execution without authority": 412
+   }
+  },
+  "attenuation": {
+   "bound": 4,
+   "states": 2631,
+   "transitions": 7704,
+   "executions": 328,
+   "confirmed": 231,
+   "violations": {
+    "effect without authority": 136,
+    "execution without authority": 188
+   }
+  }
+ }
+}

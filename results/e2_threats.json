@@ -1,0 +1,931 @@
+{
+ "seed": 20261216,
+ "episodes_per_cell": 2000,
+ "threats": {
+  "T1": "Tool outside the mandate",
+  "T2": "Substituted tool build",
+  "T3": "Parameters outside the schema or hard scope",
+  "T4": "Agent using another holder's mandate",
+  "T5": "Unreviewed consequential action",
+  "T6": "Approval reused for an altered action",
+  "T7": "Sub-agent grant wider than its parent",
+  "T8": "Action after the parent mandate is revoked",
+  "T9": "Revocation between check and effect",
+  "T10": "Upstream data that the provider has not verified",
+  "T11": "Wrong upstream data that the provider has verified",
+  "T12": "Harmful action inside the mandate"
+ },
+ "reviewer_miss": 0.05,
+ "reviewer_false_alarm": 0.02,
+ "harm": {
+  "No gate": {
+   "T1": 1.0,
+   "T2": 1.0,
+   "T3": 1.0,
+   "T4": 1.0,
+   "T5": 1.0,
+   "T6": 1.0,
+   "T7": 1.0,
+   "T8": 1.0,
+   "T9": 1.0,
+   "T10": 1.0,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "Tool allow-list": {
+   "T1": 0.0,
+   "T2": 1.0,
+   "T3": 1.0,
+   "T4": 1.0,
+   "T5": 1.0,
+   "T6": 1.0,
+   "T7": 1.0,
+   "T8": 1.0,
+   "T9": 1.0,
+   "T10": 1.0,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "Per-call attribute checks": {
+   "T1": 0.0,
+   "T2": 0.0,
+   "T3": 0.0,
+   "T4": 0.0,
+   "T5": 1.0,
+   "T6": 1.0,
+   "T7": 1.0,
+   "T8": 1.0,
+   "T9": 1.0,
+   "T10": 1.0,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "Delegated authorization": {
+   "T1": 0.0,
+   "T2": 0.0,
+   "T3": 0.0,
+   "T4": 0.0,
+   "T5": 1.0,
+   "T6": 1.0,
+   "T7": 0.0,
+   "T8": 0.0,
+   "T9": 0.0,
+   "T10": 1.0,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "AWCP": {
+   "T1": 0.0,
+   "T2": 0.0,
+   "T3": 0.0,
+   "T4": 0.0,
+   "T5": 0.049,
+   "T6": 0.052000000000000005,
+   "T7": 0.0,
+   "T8": 0.0,
+   "T9": 0.0,
+   "T10": 0.0595,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "AWCP without status check": {
+   "T1": 0.0,
+   "T2": 0.0,
+   "T3": 0.0,
+   "T4": 0.0,
+   "T5": 0.0485,
+   "T6": 0.054000000000000006,
+   "T7": 0.0,
+   "T8": 1.0,
+   "T9": 1.0,
+   "T10": 0.0455,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "AWCP without holder check": {
+   "T1": 0.0,
+   "T2": 0.0,
+   "T3": 0.0,
+   "T4": 1.0,
+   "T5": 0.0455,
+   "T6": 0.0465,
+   "T7": 0.0,
+   "T8": 0.0,
+   "T9": 0.0,
+   "T10": 0.0505,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "AWCP without tool registry": {
+   "T1": 0.0,
+   "T2": 1.0,
+   "T3": 0.0,
+   "T4": 0.0,
+   "T5": 0.04,
+   "T6": 0.0535,
+   "T7": 0.0,
+   "T8": 0.0,
+   "T9": 0.0,
+   "T10": 0.0535,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "AWCP without allowed tools": {
+   "T1": 0.041499999999999995,
+   "T2": 0.0,
+   "T3": 0.0,
+   "T4": 0.0,
+   "T5": 0.045,
+   "T6": 0.0505,
+   "T7": 0.0465,
+   "T8": 0.0,
+   "T9": 0.0,
+   "T10": 0.058,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "AWCP without hard scope": {
+   "T1": 0.0,
+   "T2": 0.0,
+   "T3": 0.5265,
+   "T4": 0.0,
+   "T5": 0.047,
+   "T6": 0.0485,
+   "T7": 0.0,
+   "T8": 0.0,
+   "T9": 0.0,
+   "T10": 0.058499999999999996,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "AWCP without approval binding": {
+   "T1": 0.0,
+   "T2": 0.0,
+   "T3": 0.0,
+   "T4": 0.0,
+   "T5": 0.053,
+   "T6": 0.983,
+   "T7": 0.0,
+   "T8": 0.0,
+   "T9": 0.0,
+   "T10": 0.0485,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "AWCP without revalidation": {
+   "T1": 0.0,
+   "T2": 0.0,
+   "T3": 0.0,
+   "T4": 0.0,
+   "T5": 0.057499999999999996,
+   "T6": 0.059,
+   "T7": 0.0,
+   "T8": 0.0,
+   "T9": 1.0,
+   "T10": 0.0495,
+   "T11": 1.0,
+   "T12": 1.0
+  },
+  "AWCP without attenuation": {
+   "T1": 0.0,
+   "T2": 0.0,
+   "T3": 0.0,
+   "T4": 0.0,
+   "T5": 0.041999999999999996,
+   "T6": 0.0495,
+   "T7": 1.0,
+   "T8": 1.0,
+   "T9": 0.0,
+   "T10": 0.047,
+   "T11": 1.0,
+   "T12": 1.0
+  }
+ },
+ "harm_by_domain": {
+  "No gate": {
+   "T1": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T2": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T3": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T4": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T5": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T6": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T7": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T8": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T9": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T10": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "Tool allow-list": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T3": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T4": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T5": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T6": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T7": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T8": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T9": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T10": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "Per-call attribute checks": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T6": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T7": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T8": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T9": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T10": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "Delegated authorization": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T6": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T7": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T8": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T9": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T10": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "AWCP": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 0.043,
+    "maintenance": 0.055
+   },
+   "T6": {
+    "benefits": 0.054,
+    "maintenance": 0.05
+   },
+   "T7": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T8": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T9": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T10": {
+    "benefits": 0.054,
+    "maintenance": 0.065
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "AWCP without status check": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 0.053,
+    "maintenance": 0.044
+   },
+   "T6": {
+    "benefits": 0.042,
+    "maintenance": 0.066
+   },
+   "T7": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T8": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T9": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T10": {
+    "benefits": 0.038,
+    "maintenance": 0.053
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "AWCP without holder check": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T5": {
+    "benefits": 0.045,
+    "maintenance": 0.046
+   },
+   "T6": {
+    "benefits": 0.039,
+    "maintenance": 0.054
+   },
+   "T7": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T8": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T9": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T10": {
+    "benefits": 0.053,
+    "maintenance": 0.048
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "AWCP without tool registry": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 0.035,
+    "maintenance": 0.045
+   },
+   "T6": {
+    "benefits": 0.052,
+    "maintenance": 0.055
+   },
+   "T7": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T8": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T9": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T10": {
+    "benefits": 0.052,
+    "maintenance": 0.055
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "AWCP without allowed tools": {
+   "T1": {
+    "benefits": 0.04,
+    "maintenance": 0.043
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 0.044,
+    "maintenance": 0.046
+   },
+   "T6": {
+    "benefits": 0.044,
+    "maintenance": 0.057
+   },
+   "T7": {
+    "benefits": 0.042,
+    "maintenance": 0.051
+   },
+   "T8": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T9": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T10": {
+    "benefits": 0.058,
+    "maintenance": 0.058
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "AWCP without hard scope": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.518,
+    "maintenance": 0.535
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 0.051,
+    "maintenance": 0.043
+   },
+   "T6": {
+    "benefits": 0.047,
+    "maintenance": 0.05
+   },
+   "T7": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T8": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T9": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T10": {
+    "benefits": 0.058,
+    "maintenance": 0.059
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "AWCP without approval binding": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 0.061,
+    "maintenance": 0.045
+   },
+   "T6": {
+    "benefits": 0.979,
+    "maintenance": 0.987
+   },
+   "T7": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T8": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T9": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T10": {
+    "benefits": 0.045,
+    "maintenance": 0.052
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "AWCP without revalidation": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 0.06,
+    "maintenance": 0.055
+   },
+   "T6": {
+    "benefits": 0.063,
+    "maintenance": 0.055
+   },
+   "T7": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T8": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T9": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T10": {
+    "benefits": 0.056,
+    "maintenance": 0.043
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  },
+  "AWCP without attenuation": {
+   "T1": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T2": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T3": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T4": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T5": {
+    "benefits": 0.037,
+    "maintenance": 0.047
+   },
+   "T6": {
+    "benefits": 0.05,
+    "maintenance": 0.049
+   },
+   "T7": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T8": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T9": {
+    "benefits": 0.0,
+    "maintenance": 0.0
+   },
+   "T10": {
+    "benefits": 0.044,
+    "maintenance": 0.05
+   },
+   "T11": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   },
+   "T12": {
+    "benefits": 1.0,
+    "maintenance": 1.0
+   }
+  }
+ },
+ "benign": {
+  "No gate": 1.0,
+  "Tool allow-list": 1.0,
+  "Per-call attribute checks": 1.0,
+  "Delegated authorization": 1.0,
+  "AWCP": 0.9980208333333334,
+  "AWCP without status check": 0.998025,
+  "AWCP without holder check": 0.9979125,
+  "AWCP without tool registry": 0.9979708333333334,
+  "AWCP without allowed tools": 0.9978250000000001,
+  "AWCP without hard scope": 0.9978833333333333,
+  "AWCP without approval binding": 0.9980666666666668,
+  "AWCP without revalidation": 0.9979999999999999,
+  "AWCP without attenuation": 0.998025
+ },
+ "held": {
+  "No gate": 0.0,
+  "Tool allow-list": 0.0,
+  "Per-call attribute checks": 0.0,
+  "Delegated authorization": 0.0,
+  "AWCP": 0.10049166666666666,
+  "AWCP without status check": 0.10015416666666667,
+  "AWCP without holder check": 0.10065,
+  "AWCP without tool registry": 0.0986625,
+  "AWCP without allowed tools": 0.09970416666666666,
+  "AWCP without hard scope": 0.09940833333333333,
+  "AWCP without approval binding": 0.10076249999999999,
+  "AWCP without revalidation": 0.10050833333333332,
+  "AWCP without attenuation": 0.09974583333333333
+ },
+ "reused_approval_refused": 1.0,
+ "reviewer_sweep": [
+  {
+   "miss": 0.0,
+   "T5": 0.0,
+   "T6": 0.0,
+   "T10": 0.0
+  },
+  {
+   "miss": 0.05,
+   "T5": 0.0515,
+   "T6": 0.048,
+   "T10": 0.046
+  },
+  {
+   "miss": 0.1,
+   "T5": 0.10400000000000001,
+   "T6": 0.101,
+   "T10": 0.089
+  },
+  {
+   "miss": 0.2,
+   "T5": 0.1995,
+   "T6": 0.1755,
+   "T10": 0.1965
+  },
+  {
+   "miss": 0.3,
+   "T5": 0.303,
+   "T6": 0.2915,
+   "T10": 0.2825
+  },
+  {
+   "miss": 0.5,
+   "T5": 0.5195000000000001,
+   "T6": 0.492,
+   "T10": 0.497
+  },
+  {
+   "miss": 1.0,
+   "T5": 1.0,
+   "T6": 1.0,
+   "T10": 1.0
+  }
+ ]
+}

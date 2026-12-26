@@ -1,0 +1,160 @@
+{
+ "seed": 20261216,
+ "trials": 20000,
+ "rate": 2.0,
+ "hop": 2.0,
+ "exec": 0.2,
+ "designs": [
+  {
+   "design": "notice",
+   "depth": 1,
+   "mean": 4.3984,
+   "ci95": 0.06234184963558588,
+   "expected": 4.4,
+   "share_any": 0.8679,
+   "max": 46
+  },
+  {
+   "design": "notice",
+   "depth": 2,
+   "mean": 8.39105,
+   "ci95": 0.08765510276968408,
+   "expected": 8.4,
+   "share_any": 0.9735,
+   "max": 57
+  },
+  {
+   "design": "notice",
+   "depth": 3,
+   "mean": 12.40695,
+   "ci95": 0.1075580722317061,
+   "expected": 12.4,
+   "share_any": 0.99465,
+   "max": 66
+  },
+  {
+   "design": "notice",
+   "depth": 4,
+   "mean": 16.33645,
+   "ci95": 0.12427866196464615,
+   "expected": 16.4,
+   "share_any": 0.999,
+   "max": 80
+  },
+  {
+   "design": "notice",
+   "depth": 5,
+   "mean": 20.3792,
+   "ci95": 0.13840868182982272,
+   "expected": 20.4,
+   "share_any": 0.99975,
+   "max": 99
+  },
+  {
+   "design": "lease",
+   "lease": 1,
+   "mean": 1.4007,
+   "ci95": 0.018329023398308397,
+   "expected": 1.4,
+   "share_any": 0.70545,
+   "max": 12
+  },
+  {
+   "design": "lease",
+   "lease": 5,
+   "mean": 5.3937,
+   "ci95": 0.051413845651935394,
+   "expected": 5.4,
+   "share_any": 0.9352,
+   "max": 23
+  },
+  {
+   "design": "lease",
+   "lease": 15,
+   "mean": 15.49875,
+   "ci95": 0.13221391257280338,
+   "expected": 15.4,
+   "share_any": 0.97735,
+   "max": 48
+  },
+  {
+   "design": "lease",
+   "lease": 60,
+   "mean": 60.69455,
+   "ci95": 0.49003707390955026,
+   "expected": 60.4,
+   "share_any": 0.9955,
+   "max": 152
+  },
+  {
+   "design": "check",
+   "mean": 0.39875,
+   "ci95": 0.008706771058671141,
+   "expected": 0.4,
+   "share_any": 0.3311,
+   "max": 5
+  },
+  {
+   "design": "awcp",
+   "delta": 0.0,
+   "mean": 0.0,
+   "ci95": 0.0,
+   "expected": 0.0,
+   "share_any": 0.0,
+   "max": 0
+  },
+  {
+   "design": "awcp",
+   "delta": 0.01,
+   "mean": 0.02085,
+   "ci95": 0.0020043970122131816,
+   "expected": 0.019508230199714396,
+   "share_any": 0.0206,
+   "max": 2
+  }
+ ],
+ "lease_tradeoff": [
+  {
+   "lease": 0,
+   "expected_interval": 0.0,
+   "blocked": 0.00827580663046435
+  },
+  {
+   "lease": 1,
+   "expected_interval": 1.4,
+   "blocked": 0.008199299014231512
+  },
+  {
+   "lease": 5,
+   "expected_interval": 5.4,
+   "blocked": 0.007627046581064722
+  },
+  {
+   "lease": 15,
+   "expected_interval": 15.4,
+   "blocked": 0.006488110417810054
+  },
+  {
+   "lease": 30,
+   "expected_interval": 30.4,
+   "blocked": 0.005226074770599191
+  },
+  {
+   "lease": 60,
+   "expected_interval": 60.4,
+   "blocked": 0.0035635240719834745
+  },
+  {
+   "lease": 120,
+   "expected_interval": 120.4,
+   "blocked": 0.002017696000171796
+  }
+ ],
+ "concurrent": {
+  "trials": 1000,
+  "tool_s": 0.001,
+  "late_locked": 0.0,
+  "late_guarded": 0.0,
+  "late_unlocked": 1.0
+ }
+}
